@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6c0029/K/v1
+canonical_location: https://kanripo.org/bkk/KR6c0029/K/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 能斷金剛般若波羅蜜多經
+  identifiers:
+    krp: KR6c0029
+    cbeta: K05n0016
+    cbeta_old_id: K05n0016
+    authorityid: CA0002341
+    json_key: K0016
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/K/K05/K05n0016.xml
+    old_id: K05n0016
+  edition:
+    short: K
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0029_000-K.yaml, hash: 'sha256:d32e069d517773b135d1653947f544c8789cfbc6369b3888bfbed161846023e3'}
+  - {seq: 1, filename: KR6c0029_001-K.yaml, hash: 'sha256:b84157344d137d66f08a1708945a63d50f1b970ed1b498a4182f846015e61a35'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0029_000-K.markers.yaml, hash: 'sha256:d3c967f9ff6c527afa5cedbbec6a698b5bee2df884258c07e99e5b6d8bc78791'}
+  - {seq: 1, role: markers, filename: assets/KR6c0029_001-K.markers.yaml, hash: 'sha256:15d266f0bce8fb7216c7ca82f937cda673599a3a913c97bfd680ffa00eb5562b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0029_K_001-juan-start
+    span:
+    - body
+    - 0
+    - 8240
+  label: 能断金剛般若波羅蜜多經　　羽
+  type: juan
+  level: 1
+hash: sha256:ec117ccd9affb6b73eb2b7e8f6df956400a5dd0f6919368810440096ae9f4fa8

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0029/k/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 能斷金剛般若波羅蜜多經
+  edition:
+    short: k
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/K/K05/K05n0016.xml
+    old_id: K05n0016
+hash: sha256:d32e069d517773b135d1653947f544c8789cfbc6369b3888bfbed161846023e3
