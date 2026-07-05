@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0029_000.yaml, hash: 'sha256:d32e069d517773b135d1653947f544c8789cfbc6369b3888bfbed161846023e3'}
-  - {seq: 1, filename: KR6c0029_001.yaml, hash: 'sha256:04f7e89ad1471d8eb300fa2372231e0b55f568906795f2d67879d85db5392def'}
+  - {seq: 1, filename: KR6c0029_001.yaml, hash: 'sha256:b84157344d137d66f08a1708945a63d50f1b970ed1b498a4182f846015e61a35'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0029_001.markers.yaml, hash: 'sha256:d00799622f4380a9464aab14de6fe20120edeed1d3add1c4418d4ac24668f05b'}
+  - {seq: 0, role: markers, filename: assets/KR6c0029_000.markers.yaml, hash: 'sha256:b9e638119e92867bd2193ebfa7c4dd446d16566aa8acfd61e9d889dfd218b745'}
+  - {seq: 1, role: markers, filename: assets/KR6c0029_001.markers.yaml, hash: 'sha256:cfdae88da963fae63e8b8ddeb954fc39aa2446b6977698aedd27a377d2e2a785'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 能断金剛般若波羅蜜多經　　羽
   type: juan
   level: 1
-hash: sha256:8d8b52b921955f2c49742b43a55879ef8322d8b45da58b3363712de2ac60be9b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d13879826a10f3d7d0ea7538b6f6e13d1c474001510b96342966bee62f9d3bc2
